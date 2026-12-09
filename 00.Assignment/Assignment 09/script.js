@@ -22,15 +22,10 @@ let quotes = [
 ]
 let button = document.getElementById("quoteBtn")
 button.addEventListener("click", function() {
-
     let randomIndex = Math.floor(Math.random() * quotes.length);
-
     let randomQuote = quotes[randomIndex];
-
     document.getElementById("quote").innerHTML =
         randomQuote.quote;
-
     document.getElementById("author").innerHTML =
         "- " + randomQuote.author;
-
 });
