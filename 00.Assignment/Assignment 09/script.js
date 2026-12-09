@@ -1,4 +1,3 @@
-
 let quotes = [
     {
         quote: "Believe in yourself.",
@@ -21,7 +20,7 @@ let quotes = [
         author: "Leonardo da Vinci"
     }
 ]
-letbutton = document.getElementById("quoteBtn")
+let button = document.getElementById("quoteBtn")
 button.addEventListener("click", function() {
 
     let randomIndex = Math.floor(Math.random() * quotes.length);
